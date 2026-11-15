@@ -1,0 +1,379 @@
+{
+    "repository":  "aitboutargante/app-repas-frontend",
+    "exported_at":  "2026-11-15T22:52:11+00:00",
+    "teams":  [
+                  {
+                      "name":  "Owners",
+                      "permission":  "owner",
+                      "units_map":  {
+                                        "repo.actions":  "owner",
+                                        "repo.projects":  "owner",
+                                        "repo.ext_issues":  "owner",
+                                        "repo.ext_wiki":  "owner",
+                                        "repo.issues":  "owner",
+                                        "repo.pulls":  "owner",
+                                        "repo.packages":  "owner",
+                                        "repo.code":  "owner",
+                                        "repo.releases":  "owner",
+                                        "repo.wiki":  "owner"
+                                    },
+                      "members":  [
+                                      {
+                                          "login":  "deva",
+                                          "full_name":  ""
+                                      }
+                                  ]
+                  },
+                  {
+                      "name":  "developers",
+                      "permission":  "none",
+                      "units_map":  {
+                                        "repo.code":  "write",
+                                        "repo.issues":  "write",
+                                        "repo.ext_wiki":  "read",
+                                        "repo.projects":  "write",
+                                        "repo.packages":  "read",
+                                        "repo.actions":  "read",
+                                        "repo.pulls":  "write",
+                                        "repo.releases":  "write",
+                                        "repo.wiki":  "read",
+                                        "repo.ext_issues":  "read"
+                                    },
+                      "members":  [
+                                      {
+                                          "login":  "deva",
+                                          "full_name":  ""
+                                      },
+                                      {
+                                          "login":  "devb",
+                                          "full_name":  ""
+                                      }
+                                  ]
+                  }
+              ],
+    "branch_protections":  [
+                               {
+                                   "rule_name":  "main",
+                                   "enable_push":  false,
+                                   "required_approvals":  1,
+                                   "block_on_rejected_reviews":  true,
+                                   "dismiss_stale_approvals":  true,
+                                   "enable_status_check":  false,
+                                   "status_check_contexts":  [
+
+                                                             ]
+                               }
+                           ],
+    "labels":  [
+                   "epic",
+                   "task",
+                   "user-story"
+               ],
+    "milestones":  [
+                       {
+                           "title":  "Sprint 1",
+                           "state":  "open",
+                           "open_issues":  0,
+                           "closed_issues":  7,
+                           "due_on":  "2026-11-20T23:59:59Z",
+                           "closed_at":  null
+                       }
+                   ],
+    "issues":  [
+                   {
+                       "number":  2,
+                       "title":  "Client",
+                       "state":  "closed",
+                       "user":  "deva",
+                       "assignees":  [
+
+                                     ],
+                       "labels":  [
+                                      "epic"
+                                  ],
+                       "milestone":  "Sprint 1",
+                       "created_at":  "2026-11-13T09:38:20Z",
+                       "closed_at":  "2026-11-15T22:33:42Z",
+                       "body":  "- [  x  ]  #3\n- [  x ]  #4",
+                       "comments":  [
+
+                                    ]
+                   },
+                   {
+                       "number":  3,
+                       "title":  "US : Inscription des clients non enregistrés",
+                       "state":  "closed",
+                       "user":  "deva",
+                       "assignees":  [
+
+                                     ],
+                       "labels":  [
+                                      "user-story"
+                                  ],
+                       "milestone":  "Sprint 1",
+                       "created_at":  "2026-11-13T09:40:26Z",
+                       "closed_at":  "2026-11-15T22:31:30Z",
+                       "body":  "### User story\n\nEn tant que client non enregistré, je veux m\u0027inscrire avec mon nom, mon adresse e-mail et un mot de passe afin de créer un compte.\n\n### Critères d\u0027acceptation\n\n- [x] l\u0027utilisateur peut entrer son nom, son adresse e-mail et un mot de passe\n- [x] l\u0027adresse e-mail doit être valide\n- [x] le mot de passe a au moins 8 caractères\n- [x] un message confirme l\u0027inscription\n\n### Story points\n\n5\n\n- [ x ]  #5",
+                       "comments":  [
+
+                                    ]
+                   },
+                   {
+                       "number":  4,
+                       "title":  "US : Connexion des clients inscrits",
+                       "state":  "closed",
+                       "user":  "deva",
+                       "assignees":  [
+
+                                     ],
+                       "labels":  [
+                                      "user-story"
+                                  ],
+                       "milestone":  "Sprint 1",
+                       "created_at":  "2026-11-13T09:41:33Z",
+                       "closed_at":  "2026-11-15T22:37:26Z",
+                       "body":  "### User story\n\nEn tant que client inscrit, je veux me connecter avec mon adresse e-mail et mon mot de passe afin d\u0027accéder à mon compte.\n\n### Critères d\u0027acceptation\n\n- [x] l\u0027utilisateur peut entrer son adresse e-mail et son mot de passe\n- [x] un message confirme la connexion\n\n### Story points\n\n3\n\n- [ x  ]  #6",
+                       "comments":  [
+
+                                    ]
+                   },
+                   {
+                       "number":  5,
+                       "title":  "Création de la page d\u0027inscription",
+                       "state":  "closed",
+                       "user":  "deva",
+                       "assignees":  [
+                                         "deva"
+                                     ],
+                       "labels":  [
+                                      "task"
+                                  ],
+                       "milestone":  "Sprint 1",
+                       "created_at":  "2026-11-13T09:55:41Z",
+                       "closed_at":  "2026-11-15T02:40:33Z",
+                       "body":  "",
+                       "comments":  [
+
+                                    ]
+                   },
+                   {
+                       "number":  6,
+                       "title":  "Création de la page de connexion",
+                       "state":  "closed",
+                       "user":  "deva",
+                       "assignees":  [
+                                         "devb"
+                                     ],
+                       "labels":  [
+                                      "task"
+                                  ],
+                       "milestone":  "Sprint 1",
+                       "created_at":  "2026-11-13T09:59:58Z",
+                       "closed_at":  "2026-11-15T02:59:03Z",
+                       "body":  "",
+                       "comments":  [
+
+                                    ]
+                   }
+               ],
+    "pulls":  [
+                  {
+                      "number":  1,
+                      "title":  "Ajoute le template d\u0027issue User story",
+                      "state":  "closed",
+                      "user":  "deva",
+                      "head":  "chore/issue-template",
+                      "base":  "main",
+                      "labels":  [
+
+                                 ],
+                      "milestone":  {
+
+                                    },
+                      "requested_reviewers":  [
+                                                  "devb"
+                                              ],
+                      "merged":  true,
+                      "merged_by":  "devb",
+                      "merged_at":  "2026-11-13T08:57:14Z",
+                      "merge_commit_sha":  "bcb6b18c6171f544ebb779978f6605e302fc286d",
+                      "created_at":  "2026-11-13T08:45:21Z",
+                      "closed_at":  "2026-11-13T08:57:14Z",
+                      "body":  "",
+                      "statuses":  [
+
+                                   ],
+                      "commits":  [
+                                      {
+                                          "sha":  "45db0e004ba84ebf930bf07afa02411aba804cc8",
+                                          "author":  "AitBoutarganteFatimaZohra",
+                                          "email":  "aitboutargantef@gmail.com",
+                                          "date":  "2026-11-13T02:10:02Z",
+                                          "message":  "Ajoute le template d\u0027issue User story"
+                                      }
+                                  ],
+                      "reviews":  [
+                                      {
+                                          "user":  "devb",
+                                          "state":  "APPROVED",
+                                          "submitted_at":  "2026-11-13T08:54:20Z",
+                                          "commit_id":  "45db0e004ba84ebf930bf07afa02411aba804cc8",
+                                          "stale":  false,
+                                          "dismissed":  false,
+                                          "body":  "",
+                                          "comments":  [
+
+                                                       ]
+                                      }
+                                  ],
+                      "comments":  [
+
+                                   ]
+                  },
+                  {
+                      "number":  7,
+                      "title":  "Ajoute la page d\u0027inscription (#5)",
+                      "state":  "closed",
+                      "user":  "deva",
+                      "head":  "feature/5-inscription-client",
+                      "base":  "main",
+                      "labels":  [
+                                     "task"
+                                 ],
+                      "milestone":  "Sprint 1",
+                      "requested_reviewers":  [
+                                                  "devb"
+                                              ],
+                      "merged":  true,
+                      "merged_by":  "deva",
+                      "merged_at":  "2026-11-15T02:40:32Z",
+                      "merge_commit_sha":  "8ad9e40f7520101bb9f41624467c46863c4258b5",
+                      "created_at":  "2026-11-15T02:09:12Z",
+                      "closed_at":  "2026-11-15T02:40:32Z",
+                      "body":  "Closes #5",
+                      "statuses":  [
+
+                                   ],
+                      "commits":  [
+                                      {
+                                          "sha":  "cbbaad3649b3d17a79612550a213d613107dc7a0",
+                                          "author":  "AitBoutarganteFatimaZohra",
+                                          "email":  "aitboutargantef@gmail.com",
+                                          "date":  "2026-11-15T02:26:54Z",
+                                          "message":  "Impose 8 caractères minimum pour le mot de passe (#5)"
+                                      },
+                                      {
+                                          "sha":  "e9e4a964de688102e8c1159174d0857a96a2d1b2",
+                                          "author":  "AitBoutarganteFatimaZohra",
+                                          "email":  "aitboutargantef@gmail.com",
+                                          "date":  "2026-11-15T02:05:32Z",
+                                          "message":  "Ajoute la page d\u0027inscription (#5)"
+                                      }
+                                  ],
+                      "reviews":  [
+                                      {
+                                          "user":  "deva",
+                                          "state":  "PENDING",
+                                          "submitted_at":  "2026-11-15T02:22:35Z",
+                                          "commit_id":  "e9e4a964de688102e8c1159174d0857a96a2d1b2",
+                                          "stale":  true,
+                                          "dismissed":  false,
+                                          "body":  "",
+                                          "comments":  [
+
+                                                       ]
+                                      },
+                                      {
+                                          "user":  "devb",
+                                          "state":  "REQUEST_CHANGES",
+                                          "submitted_at":  "2026-11-15T02:25:19Z",
+                                          "commit_id":  "e9e4a964de688102e8c1159174d0857a96a2d1b2",
+                                          "stale":  true,
+                                          "dismissed":  true,
+                                          "body":  "",
+                                          "comments":  [
+                                                           {
+                                                               "user":  "devb",
+                                                               "path":  "src/components/SignUpForm.jsx",
+                                                               "position":  17,
+                                                               "body":  "Le critère \"le mot de passe a au moins 8 caractères\" n\u0027est pas respecté : ajouter minLength={8}."
+                                                           }
+                                                       ]
+                                      },
+                                      {
+                                          "user":  "devb",
+                                          "state":  "APPROVED",
+                                          "submitted_at":  "2026-11-15T02:30:31Z",
+                                          "commit_id":  "cbbaad3649b3d17a79612550a213d613107dc7a0",
+                                          "stale":  false,
+                                          "dismissed":  false,
+                                          "body":  "",
+                                          "comments":  [
+
+                                                       ]
+                                      }
+                                  ],
+                      "comments":  [
+
+                                   ]
+                  },
+                  {
+                      "number":  8,
+                      "title":  "Ajoute la page de connexion (#6)",
+                      "state":  "closed",
+                      "user":  "devb",
+                      "head":  "feature/6-connexion-client",
+                      "base":  "main",
+                      "labels":  [
+                                     "task"
+                                 ],
+                      "milestone":  "Sprint 1",
+                      "requested_reviewers":  [
+                                                  "deva"
+                                              ],
+                      "merged":  true,
+                      "merged_by":  "deva",
+                      "merged_at":  "2026-11-15T02:59:03Z",
+                      "merge_commit_sha":  "0bc5fa4f4cd76daaa655f9547db2b51bb98ca7b3",
+                      "created_at":  "2026-11-15T02:15:13Z",
+                      "closed_at":  "2026-11-15T02:59:03Z",
+                      "body":  "Closes #6",
+                      "statuses":  [
+
+                                   ],
+                      "commits":  [
+                                      {
+                                          "sha":  "466c419aeec764d9cbc2aaeb501ed3bfd31ad5f8",
+                                          "author":  "Fatima Zohra Ait Boutargante (Dév B)",
+                                          "email":  "aitboutargantef+devb@gmail.com",
+                                          "date":  "2026-11-15T02:51:12Z",
+                                          "message":  "Résout le conflit avec main dans App.jsx"
+                                      },
+                                      {
+                                          "sha":  "76c7dffe649b04c8b711ec4898a852dae2f6182b",
+                                          "author":  "Fatima Zohra Ait Boutargante (Dév B)",
+                                          "email":  "aitboutargantef+devb@gmail.com",
+                                          "date":  "2026-11-15T02:11:08Z",
+                                          "message":  "Ajoute la page de connexion (#6)"
+                                      }
+                                  ],
+                      "reviews":  [
+                                      {
+                                          "user":  "deva",
+                                          "state":  "APPROVED",
+                                          "submitted_at":  "2026-11-15T02:53:12Z",
+                                          "commit_id":  "466c419aeec764d9cbc2aaeb501ed3bfd31ad5f8",
+                                          "stale":  false,
+                                          "dismissed":  false,
+                                          "body":  "",
+                                          "comments":  [
+
+                                                       ]
+                                      }
+                                  ],
+                      "comments":  [
+
+                                   ]
+                  }
+              ]
+}

@@ -1,4 +1,5 @@
 import Header from "./components/Header.jsx";
+import SignUpForm from "./components/SignUpForm.jsx";
 
 export default function App() {
   return (
@@ -7,6 +8,7 @@ export default function App() {
       <main>
         <h2>Bienvenue sur App Repas</h2>
         <p>Commandez vos plats préférés auprès des restaurants de votre ville.</p>
+        <SignUpForm />
       </main>
     </>
   );

@@ -14,7 +14,7 @@ export default function SignUpForm() {
       <form onSubmit={inscrire}>
         <input name="nom" placeholder="Nom" required />
         <input name="email" type="email" placeholder="E-mail" required />
-        <input name="motDePasse" type="password" placeholder="Mot de passe" required />
+        <input name="motDePasse" type="password" placeholder="Mot de passe" minLength={8} required />
         <button type="submit">S'inscrire</button>
       </form>
       {message && <p>{message}</p>}
